@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Creator's Orbit — PR & Influencer Marketing Agency. Connecting brands with the right creators." />
+  <title>Creator's Orbit | PR & Influencer Marketing Agency</title>
+
+  <!-- Favicon emoji -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+<!-- ═══════════════════════════════════════════
+     LOADER
+════════════════════════════════════════════ -->
+<div id="loader">
+  <div class="loader-logo">Creator's Orbit</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     BACKGROUND EFFECTS
+════════════════════════════════════════════ -->
+<div class="bg-mesh" aria-hidden="true">
+  <span></span><span></span><span></span>
+</div>
+<canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+<!-- ═══════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg" id="mainNav" aria-label="Main navigation">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand" href="#hero">
+      Creator's Orbit
+      <small class="tagline-nav">Brands Ko Banaye Star</small>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-lg-center gap-lg-1 py-3 py-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#how-we-work">How We Work</a></li>
+        <li class="nav-item"><a class="nav-link" href="#influencers">Network</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Campaigns</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn-glow" href="#cta" style="padding:0.55rem 1.4rem;font-size:0.84rem;">
+            <span>Start Campaign</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Text -->
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="hero-badge">✦ Pakistan's Premier Influencer Agency</div>
+
+        <h1 class="hero-title">
+          Connecting Brands<br/>
+          with the <span class="highlight">Right Creators</span>
+        </h1>
+
+        <p class="hero-tagline">"Brands Ko Banaye Star"</p>
+
+        <p class="hero-sub">
+          We help brands grow through real creators — targeted campaigns,
+          measurable results, and authentic storytelling.
+        </p>
+
+        <!-- Typed label -->
+        <p style="color:var(--clr-grey);font-size:0.88rem;margin-bottom:2rem;">
+          Specialising in
+          <strong style="color:var(--clr-pink)" id="typed-text"></strong>
+          <span style="animation:blink 1s step-end infinite;color:var(--clr-pink)">|</span>
+        </p>
+
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn-glow" href="#cta">
+            <span>🚀 Start Campaign</span>
+          </a>
+          <a class="btn-outline-glow" href="#contact">
+            <span>Contact Us</span>
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div class="hero-stat-item">
+            <div class="stat-num" data-target="50" data-suffix="+">0+</div>
+            <div class="stat-label">Brands Served</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="stat-num" data-target="4" data-suffix="M+">0M+</div>
+            <div class="stat-label">Network Reach</div>
+          </div>
+          <div class="hero-stat-item">
+            <div class="stat-num" data-target="100" data-suffix="+">0+</div>
+            <div class="stat-label">Campaigns Run</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual -->
+      <div class="col-lg-6 d-flex justify-content-center" data-aos="fade-left" data-aos-delay="150">
+        <div class="hero-visual">
+          <div class="hero-orbit-ring ring-3"></div>
+          <div class="hero-orbit-ring ring-2">
+            <div class="ring-dot"></div>
+          </div>
+          <div class="hero-orbit-ring ring-1">
+            <div class="ring-dot"></div>
+          </div>
+          <div class="hero-center-glow">
+            <span class="hero-center-icon">🌟</span>
+          </div>
+
+          <!-- Floating badges -->
+          <div class="floating-badge">
+            <span class="badge-icon">📈</span>
+            <div>
+              <div style="font-weight:700;font-size:0.9rem;">+340%</div>
+              <div style="color:var(--clr-grey);font-size:0.72rem;">Avg. Engagement Lift</div>
+            </div>
+          </div>
+          <div class="floating-badge">
+            <span class="badge-icon">🤝</span>
+            <div>
+              <div style="font-weight:700;font-size:0.9rem;">50+ Creators</div>
+              <div style="color:var(--clr-grey);font-size:0.72rem;">In Our Network</div>
+            </div>
+          </div>
+          <div class="floating-badge">
+            <span class="badge-icon">⚡</span>
+            <div>
+              <div style="font-weight:700;font-size:0.9rem;">Fast Results</div>
+              <div style="color:var(--clr-grey);font-size:0.72rem;">7-Day Turnaround</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════ -->
+<section id="about" class="py-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Icon Grid -->
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="about-img-wrap">
+          <div class="about-glow-box"></div>
+          <div class="about-icon-grid">
+            <div class="glass-card about-icon-card" data-aos="zoom-in" data-aos-delay="0">
+              <span class="icon">🎯</span>
+              <strong>Targeted</strong>
+              <p>Precision influencer matching</p>
+            </div>
+            <div class="glass-card about-icon-card" data-aos="zoom-in" data-aos-delay="100">
+              <span class="icon">📊</span>
+              <strong>Data-Driven</strong>
+              <p>Every decision backed by data</p>
+            </div>
+            <div class="glass-card about-icon-card" data-aos="zoom-in" data-aos-delay="200">
+              <span class="icon">🌐</span>
+              <strong>Wide Reach</strong>
+              <p>4M+ combined audience</p>
+            </div>
+            <div class="glass-card about-icon-card" data-aos="zoom-in" data-aos-delay="300">
+              <span class="icon">🤝</span>
+              <strong>Full Service</strong>
+              <p>End-to-end campaign handling</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">
+          Pakistan's Most <span style="color:var(--clr-pink)">Trusted</span><br/>Influencer Agency
+        </h2>
+        <div class="pink-line"></div>
+        <p class="section-sub" style="max-width:100%;">
+          We are a PR &amp; Influencer Marketing Agency focused on connecting brands with the right creators.
+          Our goal is to help brands achieve <strong style="color:#fff;">visibility, engagement, and growth</strong>
+          through targeted campaigns. We create campaigns that deliver real results — not just content.
+        </p>
+
+        <ul class="about-list mt-4">
+          <li><i class="bi bi-check-circle-fill"></i> We match your brand with creators who truly resonate with your audience</li>
+          <li><i class="bi bi-check-circle-fill"></i> Every campaign is custom-built around your goals and budget</li>
+          <li><i class="bi bi-check-circle-fill"></i> Transparent reporting and real-time campaign tracking</li>
+          <li><i class="bi bi-check-circle-fill"></i> From micro to mega influencers — we have the right fit for every brand</li>
+          <li><i class="bi bi-check-circle-fill"></i> We handle everything: negotiations, briefs, content review, and publishing</li>
+        </ul>
+
+        <a class="btn-glow mt-2" href="#contact">
+          <span>Let's Talk Strategy</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════ -->
+<section id="services" class="py-section">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label mx-auto" style="padding-left:0;padding-right:2rem;display:inline-flex;align-items:center;gap:0.5rem;">
+        <span>Our Services</span>
+      </div>
+      <h2 class="section-title mt-1">Everything Your Brand Needs</h2>
+      <p class="section-sub mx-auto text-center">
+        From influencer matchmaking to full campaign management — we've got you covered.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Service 1 -->
+      <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card service-card">
+          <span class="service-num">01</span>
+          <div class="service-icon-wrap">🤳</div>
+          <h4>Influencer Marketing</h4>
+          <p>We connect your brand with the perfect influencers across Instagram, TikTok, and YouTube to maximise authentic reach and engagement.</p>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card service-card">
+          <span class="service-num">02</span>
+          <div class="service-icon-wrap">📰</div>
+          <h4>PR Campaigns</h4>
+          <p>Strategic public relations that put your brand in the spotlight — media placements, press coverage, and reputation management.</p>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card service-card">
+          <span class="service-num">03</span>
+          <div class="service-icon-wrap">🤝</div>
+          <h4>Brand Collaborations</h4>
+          <p>Facilitate powerful brand-creator partnerships that produce co-created content, product launches, and long-term endorsements.</p>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card service-card">
+          <span class="service-num">04</span>
+          <div class="service-icon-wrap">✍️</div>
+          <h4>Content Strategy</h4>
+          <p>Build a data-backed content roadmap that aligns your brand voice, platform algorithm, and audience interests for maximum impact.</p>
+        </div>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card service-card">
+          <span class="service-num">05</span>
+          <div class="service-icon-wrap">⚙️</div>
+          <h4>Campaign Management</h4>
+          <p>End-to-end execution — from creator briefs and content approval to scheduling, posting, and in-depth performance reporting.</p>
+        </div>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card service-card">
+          <span class="service-num">06</span>
+          <div class="service-icon-wrap">📊</div>
+          <h4>Analytics &amp; Reporting</h4>
+          <p>Detailed campaign analytics: impressions, reach, engagement rate, ROI tracking, and actionable insights to optimise future campaigns.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════
+     HOW WE WORK
+════════════════════════════════════════════ -->
+<section id="how-we-work" class="py-section">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label" style="padding-left:0;display:inline-block;">How We Work</div>
+      <h2 class="section-title mt-1">Our Proven Process</h2>
+      <p class="section-sub mx-auto text-center">
+        A simple, transparent 4-step process that takes your brand from idea to viral campaign.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card step-card flex-column text-center align-items-center p-4">
+          <div class="step-number-wrap mb-3">1</div>
+          <div class="step-icon">🔍</div>
+          <h4>Understanding Your Brand &amp; Goals</h4>
+          <p>We deep-dive into your brand identity, target audience, and campaign objectives to craft a winning strategy.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card step-card flex-column text-center align-items-center p-4">
+          <div class="step-number-wrap mb-3">2</div>
+          <div class="step-icon">🎯</div>
+          <h4>Selecting Relevant Influencers</h4>
+          <p>We handpick creators whose audience, tone, and niche perfectly align with your brand — no random pickings.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card step-card flex-column text-center align-items-center p-4">
+          <div class="step-number-wrap mb-3">3</div>
+          <div class="step-icon">📋</div>
+          <h4>Planning Content Strategy</h4>
+          <p>We create detailed content briefs, scripts, and creative direction to ensure every post hits your brand goals.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-xl-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="glass-card step-card flex-column text-center align-items-center p-4">
+          <div class="step-number-wrap mb-3">4</div>
+          <div class="step-icon">🚀</div>
+          <h4>Executing Campaigns &amp; Tracking Results</h4>
+          <p>Full campaign execution with real-time monitoring, performance dashboards, and detailed outcome reports.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════
+     INFLUENCER NETWORK
+════════════════════════════════════════════ -->
+<section id="influencers" class="py-section">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label" style="padding-left:0;display:inline-block;">Our Network</div>
+      <h2 class="section-title mt-1">Meet Our <span style="color:var(--clr-pink)">Creators</span></h2>
+      <p class="section-sub mx-auto text-center">
+        A curated network of Pakistan's top content creators across every major niche.
+      </p>
+    </div>
+
+    <!-- Cards injected by JS -->
+    <div class="influencer-grid" id="influencer-grid"></div>
+
+    <div class="text-center mt-5" data-aos="fade-up">
+      <p class="text-muted" style="font-size:0.88rem;color:var(--clr-grey) !important;">
+        + Many more creators across fashion, tech, gaming, food, lifestyle &amp; more
+      </p>
+      <a class="btn-outline-glow mt-3" href="#contact">
+        <span>Join Our Network</span>
+        <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════
+     PRICING / CAMPAIGN OPTIONS
+════════════════════════════════════════════ -->
+<section id="pricing" class="py-section">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label" style="padding-left:0;display:inline-block;">Campaign Packages</div>
+      <h2 class="section-title mt-1">Choose Your <span style="color:var(--clr-pink)">Campaign</span></h2>
+      <p class="section-sub mx-auto text-center">
+        Flexible packages designed to match your brand's scale and ambition.
+      </p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Starter -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="glass-card pricing-card">
+          <span class="pricing-icon">🌱</span>
+          <div class="pricing-name">Starter</div>
+          <div class="pricing-divider"></div>
+          <p style="font-size:0.85rem;color:var(--clr-grey);">Perfect for emerging brands ready to test the waters.</p>
+          <ul class="pricing-features">
+            <li><i class="bi bi-check-circle-fill"></i> 3 Micro Influencers</li>
+            <li><i class="bi bi-check-circle-fill"></i> 1 Reel + 2–3 Stories</li>
+            <li><i class="bi bi-check-circle-fill"></i> Basic Content Brief</li>
+            <li><i class="bi bi-check-circle-fill"></i> Campaign Report</li>
+            <li><i class="bi bi-check-circle-fill"></i> 1 Platform (IG / TikTok)</li>
+          </ul>
+          <a class="btn-outline-glow w-100 justify-content-center" href="#contact">
+            <span>Get Started</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Growth (featured) -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card pricing-card featured">
+          <span class="pricing-icon">🚀</span>
+          <div class="pricing-name">Growth</div>
+          <div class="pricing-divider"></div>
+          <p style="font-size:0.85rem;color:var(--clr-grey);">Ideal for brands looking to scale reach and engagement fast.</p>
+          <ul class="pricing-features">
+            <li><i class="bi bi-check-circle-fill"></i> 5 Influencers (Micro + Mid)</li>
+            <li><i class="bi bi-check-circle-fill"></i> 1 Reel + 3–4 Stories</li>
+            <li><i class="bi bi-check-circle-fill"></i> Detailed Content Strategy</li>
+            <li><i class="bi bi-check-circle-fill"></i> Full Performance Report</li>
+            <li><i class="bi bi-check-circle-fill"></i> Multi-Platform Coverage</li>
+            <li><i class="bi bi-check-circle-fill"></i> Dedicated Account Manager</li>
+          </ul>
+          <a class="btn-glow w-100 justify-content-center" href="#contact">
+            <span>Start Growing</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Premium -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card pricing-card">
+          <span class="pricing-icon">👑</span>
+          <div class="pricing-name">Premium</div>
+          <div class="pricing-divider"></div>
+          <p style="font-size:0.85rem;color:var(--clr-grey);">Full-scale campaigns for brands that demand maximum impact.</p>
+          <ul class="pricing-features">
+            <li><i class="bi bi-check-circle-fill"></i> 7+ Influencers (All Tiers)</li>
+            <li><i class="bi bi-check-circle-fill"></i> 2 Reels + 4–5 Stories</li>
+            <li><i class="bi bi-check-circle-fill"></i> Custom Creative Direction</li>
+            <li><i class="bi bi-check-circle-fill"></i> Real-Time Campaign Dashboard</li>
+            <li><i class="bi bi-check-circle-fill"></i> PR + Social Media Coverage</li>
+            <li><i class="bi bi-check-circle-fill"></i> Priority Support &amp; Review</li>
+          </ul>
+          <a class="btn-outline-glow w-100 justify-content-center" href="#contact">
+            <span>Go Premium</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="pricing-note" style="color:var(--clr-grey);">
+      ⚠️ Final pricing depends on campaign requirements, influencer tier, and duration.
+      <a href="#contact" style="color:var(--clr-pink);">Contact us</a> for a custom quote.
+    </p>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════
+     WHY WORK WITH US
+════════════════════════════════════════════ -->
+<section id="why-us" class="py-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="section-label">Why Choose Us</div>
+        <h2 class="section-title mt-1">Why Work <span style="color:var(--clr-pink)">With Us?</span></h2>
+        <div class="pink-line"></div>
+        <p class="section-sub">
+          We're not just another agency. We're your brand's growth partner — obsessed with results, not just reach.
+        </p>
+        <a class="btn-glow mt-4" href="#contact">
+          <span>Partner With Us</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="row g-3">
+
+          <div class="col-sm-6" data-aos="zoom-in" data-aos-delay="0">
+            <div class="glass-card why-card">
+              <div class="why-icon">🎯</div>
+              <div>
+                <h5>Targeted Influencer Matching</h5>
+                <p>We analyse audience demographics, engagement quality, and brand alignment before any partnership.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6" data-aos="zoom-in" data-aos-delay="100">
+            <div class="glass-card why-card">
+              <div class="why-icon">🧠</div>
+              <div>
+                <h5>Customised Strategies</h5>
+                <p>Every brand is unique — we build custom campaign blueprints, not cookie-cutter templates.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6" data-aos="zoom-in" data-aos-delay="200">
+            <div class="glass-card why-card">
+              <div class="why-icon">📈</div>
+              <div>
+                <h5>Result-Driven Campaigns</h5>
+                <p>We track KPIs that matter — reach, engagement, conversions, and real business growth.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="glass-card why-card">
+              <div class="why-icon">🔄</div>
+              <div>
+                <h5>End-to-End Handling</h5>
+                <p>From creator outreach to content approval to posting — we handle every step so you don't have to.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════
+     CTA
+════════════════════════════════════════════ -->
+<section id="cta">
+  <div class="container position-relative" style="z-index:1;" data-aos="zoom-in">
+    <div class="cta-title">
+      Ready to Make Your<br/>
+      Brand a <span style="color:var(--clr-pink);">⭐ Star?</span>
+    </div>
+    <p class="cta-sub">
+      Join 50+ brands that have grown with Creator's Orbit.
+    </p>
+    <div class="d-flex flex-wrap justify-content-center gap-3">
+      <a class="btn-glow" href="#contact" style="font-size:1rem;padding:0.9rem 2.5rem;">
+        <span>🚀 Start Campaign</span>
+      </a>
+      <a class="btn-outline-glow" href="https://wa.me/923192119162" target="_blank" rel="noopener">
+        <i class="bi bi-whatsapp"></i>
+        <span>WhatsApp Us</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════ -->
+<section id="contact" class="py-section">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label" style="padding-left:0;display:inline-block;">Contact Us</div>
+      <h2 class="section-title mt-1">Let's <span style="color:var(--clr-pink)">Connect</span></h2>
+      <p class="section-sub mx-auto text-center">
+        Ready to launch? Fill out the form and our team will reach out within 24 hours.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Info -->
+      <div class="col-lg-4" data-aos="fade-right">
+        <div class="glass-card contact-info-card">
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+923192119162">0319-2119162</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="bi bi-instagram"></i></div>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://instagram.com/creatorsorbit" target="_blank" rel="noopener">@creatorsorbit</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:hello@creatorsorbit.com">hello@creatorsorbit.com</a>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <strong>Location</strong>
+              <span>Karachi, Pakistan</span>
+            </div>
+          </div>
+
+          <!-- Social Icons -->
+          <div class="contact-social-links mt-3">
+            <a href="https://instagram.com/creatorsorbit" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://wa.me/923192119162" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">
+              <i class="bi bi-tiktok"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="col-lg-8" data-aos="fade-left">
+        <div class="glass-card form-card">
+          <!-- FIX: novalidate removed so native + custom validation both work; name attrs added -->
+          <form id="contactForm">
+            <div class="row g-3">
+
+              <div class="col-sm-6">
+                <label class="form-label" for="fName">Your Name <span class="required-star">*</span></label>
+                <input type="text" class="form-control" id="fName" name="name"
+                       placeholder="e.g. Ahmed Khan" required minlength="2" autocomplete="name" />
+                <div class="field-error" id="fName-error"></div>
+              </div>
+
+              <div class="col-sm-6">
+                <label class="form-label" for="fBrand">Brand / Company <span class="required-star">*</span></label>
+                <input type="text" class="form-control" id="fBrand" name="brand"
+                       placeholder="e.g. Acme Pvt Ltd" required minlength="2" autocomplete="organization" />
+                <div class="field-error" id="fBrand-error"></div>
+              </div>
+
+              <div class="col-sm-6">
+                <label class="form-label" for="fEmail">Email Address <span class="required-star">*</span></label>
+                <input type="email" class="form-control" id="fEmail" name="email"
+                       placeholder="hello@yourbrand.com" required autocomplete="email" />
+                <div class="field-error" id="fEmail-error"></div>
+              </div>
+
+              <div class="col-sm-6">
+                <label class="form-label" for="fPhone">Phone / WhatsApp</label>
+                <input type="tel" class="form-control" id="fPhone" name="phone"
+                       placeholder="0300-0000000" autocomplete="tel"
+                       pattern="^[0-9+\-\s()]{7,15}$" />
+                <div class="field-error" id="fPhone-error"></div>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label" for="fService">Service Interested In <span class="required-star">*</span></label>
+                <select class="form-select" id="fService" name="service" required>
+                  <option value="" disabled selected>Select a service…</option>
+                  <option value="Influencer Marketing">Influencer Marketing</option>
+                  <option value="PR Campaign">PR Campaign</option>
+                  <option value="Brand Collaboration">Brand Collaboration</option>
+                  <option value="Content Strategy">Content Strategy</option>
+                  <option value="Campaign Management">Campaign Management</option>
+                  <option value="Full Package">Full Package</option>
+                </select>
+                <div class="field-error" id="fService-error"></div>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label" for="fMessage">Tell Us About Your Brand <span class="required-star">*</span></label>
+                <textarea class="form-control" id="fMessage" name="message" rows="4"
+                          placeholder="Share your campaign goals, target audience, budget range, and any other details…"
+                          required minlength="20"></textarea>
+                <div class="field-error" id="fMessage-error"></div>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" id="submitBtn" class="btn-glow w-100 justify-content-center" style="font-size:1rem;padding:0.9rem;">
+                  <span>Send Message</span>
+                  <i class="bi bi-send-fill"></i>
+                </button>
+              </div>
+
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Brand -->
+      <div class="col-lg-4">
+        <div class="footer-brand">Creator's Orbit</div>
+        <div class="footer-tagline">Brands Ko Banaye Star</div>
+        <p class="footer-desc">Pakistan's premier PR &amp; Influencer Marketing Agency — connecting brands with the right creators for real results.</p>
+        <div class="contact-social-links mt-3">
+          <a href="https://instagram.com/creatorsorbit" class="social-link" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://wa.me/923192119162" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-sm-6 col-lg-2">
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how-we-work">How We Work</a></li>
+          <li><a href="#influencers">Our Network</a></li>
+          <li><a href="#pricing">Campaigns</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="footer-heading">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Influencer Marketing</a></li>
+          <li><a href="#services">PR Campaigns</a></li>
+          <li><a href="#services">Brand Collaborations</a></li>
+          <li><a href="#services">Content Strategy</a></li>
+          <li><a href="#services">Campaign Management</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-lg-3">
+        <div class="footer-heading">Get In Touch</div>
+        <ul class="footer-links">
+          <li><a href="tel:+923192119162"><i class="bi bi-telephone me-2" style="color:var(--clr-pink)"></i>0319-2119162</a></li>
+          <li><a href="https://instagram.com/creatorsorbit" target="_blank" rel="noopener"><i class="bi bi-instagram me-2" style="color:var(--clr-pink)"></i>@creatorsorbit</a></li>
+          <li><a href="https://wa.me/923192119162" target="_blank" rel="noopener"><i class="bi bi-whatsapp me-2" style="color:var(--clr-pink)"></i>WhatsApp Us</a></li>
+          <li><a href="mailto:hello@creatorsorbit.com"><i class="bi bi-envelope me-2" style="color:var(--clr-pink)"></i>hello@creatorsorbit.com</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        © 2025 <a href="#hero">Creator's Orbit</a>. All rights reserved.
+      </p>
+      <p class="footer-copy">Made with ❤️ in Pakistan</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     FLOATING BUTTONS
+════════════════════════════════════════════ -->
+<button id="scrollTop" aria-label="Scroll to top">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<a id="waFloat" href="https://wa.me/923192119162" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<!-- ═══════════════════════════════════════════
+     SCRIPTS
+════════════════════════════════════════════ -->
+<!-- jQuery -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<!-- Bootstrap 5 Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<!-- Custom Script -->
+<script src="script.js"></script>
+
+<!-- Blink cursor keyframe inline -->
+<style>
+@keyframes blink {
+  0%,100% { opacity:1; }
+  50%      { opacity:0; }
+}
+</style>
+
+</body>
+</html>
